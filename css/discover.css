@@ -1,0 +1,15 @@
+.dcf{margin:6px 16px;display:grid;gap:8px}
+.dcf input{border:1px solid rgba(128,128,128,.35);background:transparent;color:inherit;border-radius:12px;padding:10px 12px;font:inherit;font-size:12px;width:100%;box-sizing:border-box}
+.dnote{margin:6px 16px;font-size:11px;line-height:1.45;color:var(--mu)}
+a.chip{text-decoration:none;color:inherit}
+.lv{color:#e0524d;font-weight:600;letter-spacing:.04em}
+.rsel{width:100%;box-sizing:border-box;border:1px solid rgba(128,128,128,.35);background:transparent;color:inherit;border-radius:12px;padding:10px 12px;font:inherit;font-size:12px}
+.rsel option{color:#222}
+.rpr{display:flex;gap:10px;margin:6px 16px 10px}.rpb{flex:1;min-width:0;text-align:left;border:0;border-radius:18px;padding:9px 14px;background:var(--bg);box-shadow:4px 4px 9px var(--dk),-4px -4px 9px var(--lt);color:inherit;font:inherit;cursor:pointer}.rpb small{display:block;font-size:9px;color:var(--mu);letter-spacing:.06em;text-transform:uppercase}.rpb b{display:block;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rpp{margin:4px 16px 12px;border-radius:22px;background:var(--bg);box-shadow:inset 4px 4px 9px var(--dk),inset -4px -4px 9px var(--lt);padding:10px 8px}.rpl{max-height:44vh;overflow:auto;padding:2px 2px 4px}.rpl .set{margin-bottom:8px}.rpl .set em{margin-left:auto;margin-right:8px}.rph{font-size:9px;letter-spacing:.1em;color:var(--mu);text-transform:uppercase;margin:10px 6px 8px}
+
+.dnote{margin:8px 16px 14px}
+.dkinds{margin:14px 6px 0;gap:12px 12px}
+.dkinds .chip{padding:10px 18px;font-size:12px}
+.dgow{margin:22px 0 18px}
+.dgob{display:block;width:100%;box-sizing:border-box;border:0;padding:14px 18px;font-size:14px;border-radius:22px;text-align:center}

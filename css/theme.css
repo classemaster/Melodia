@@ -1,0 +1,4 @@
+/* Variables de couleur et thèmes clair / sombre */
+:root{--bg:#eceff5;--dk:#cdd1dc;--lt:#fbfcff;--tx:#2b2d33;--mu:#9a9eaa;--ac:#5a9cc4;--g1:#a9ecf1;--g2:#aebdd9;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#25272e;--dk:#1a1b20;--lt:#30333c;--tx:#e8eaf0;--mu:#8b90a0;--ac:#7fb8dc;--g1:#5fa8b4;--g2:#6f86b0;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#25272e;--dk:#1a1b20;--lt:#30333c;--tx:#e8eaf0;--mu:#8b90a0;--ac:#7fb8dc;--g1:#5fa8b4;--g2:#6f86b0;color-scheme:dark}
